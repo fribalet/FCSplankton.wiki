@@ -24,9 +24,9 @@ Note that if you have a sample which is run unstained and stained, the unstained
 
 ## File Path Formatting
 Before starting analysis, ensure your data is saved in the following file path format to ensure compatibility with the `FCSplankton` analysis pipeline. 
-
+```
 /Project_Folder
-metadata.txt
+ metadata.txt
 /plots
 /unstained
 	/raw
@@ -36,4 +36,4 @@ metadata.txt
 	/raw
 		sybr_001.fcs
 gating.R
-
+```
