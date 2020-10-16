@@ -49,7 +49,7 @@ system(paste0("mkdir ",folder, "/gating"))
 ```
 
 ## Get set - GATE!
-Here are the steps to set individual gates for each `.fcs` file:
+Here are the steps to set individual gates on each `.fcs` file:
 1. Make sure that `gating <- TRUE`
 2. Gate the `beads`. This is necessary to normalize light scatter and fluorescence values to the mean bead values and thereby facilitate the gating of microbial populations.
 ```
