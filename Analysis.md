@@ -103,7 +103,8 @@ dev.off()
 
 
 ## Perform aggregate statistics
-1. Calculate the count and mean of normalized forward scatter and fluorescence values for one `.fcs` file:
+Here are the steps to perform aggregate statistics on each .fcs file:
+1. Calculate the count and mean of normalized forward scatter and fluorescence values:
 
 ```
 stat_table <- NULL
