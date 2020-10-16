@@ -15,7 +15,7 @@ install_github(“fribalet/FCSplankton”)
 ```
 
 ## Required Data 
-`FCSplankton` package requires raw `.fcs` files and a text file containing sample metadata which includes, but is not limited to: date/time (YYYY-mm-ddThh:mm:ss), latitude, longitude, sample volume, etc.
+`FCSplankton` package requires raw `.fcs` files and a text file containing sample metadata which includes, but is not limited to: date/time (%Y-%m-%dT%H:%M:%S), latitude (decimal degrees), longitude (decimal degrees), sample volume (microliter), etc.
 
 ## File Naming
 `gating.R` utilizes informed manual gating. Informed manual gating displays unstained gating parameters to better inform the gating of stained samples. It also works when re-analyzing a sample. It will display the previous gates to help guide new gating parameters. Informed manual gating relies on files having a consistent naming scheme which includes a unique naming prefix along with an identical numeric index indicating it is the same sample. 
