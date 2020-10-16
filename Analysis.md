@@ -141,4 +141,4 @@ write_csv(summary_table,path=paste0(folder, "/summary.csv"))
 ```
 
 This `.csv` file will later be merged with sample metadata to curate all the data into a single excel spreadsheet formatted specifically for Simons CMAP ingestion. 
-The curation is done in a Jupyter notebook available [here](https://github.com/fribalet/FCSplankton/blob/master/notebooks/curation.ipynb) 
+The curation is done in a Jupyter notebook available [here](https://github.com/fribalet/FCSplankton/blob/master/notebooks/curation.ipynb). 
