@@ -103,7 +103,7 @@ dev.off()
 
 
 ## Perform aggregate statistics
-Here are the steps to perform aggregate statistics on each .fcs file:
+Here are the steps to perform aggregate statistics on each `.fcs` file:
 1. Calculate the count and mean of normalized forward scatter and fluorescence values:
 
 ```
