@@ -1,6 +1,6 @@
 **Created by Kelsy Cain**
 
-## Installation
+## Download the package
 1. Clone the FCSplankton git repository into your computer. This will create a FCSplankton-master folder containing the files needed for analysis and data curation in the root of the computer. Open the terminal and type:
 
 ```
