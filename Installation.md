@@ -18,9 +18,9 @@ install_github(“fribalet/FCSplankton”)
 `FCSplankton` package requires raw `.fcs` files and a text file containing sample metadata which includes, but is not limited to: date/time (%Y-%m-%dT%H:%M:%S), latitude (decimal degrees), longitude (decimal degrees), sample volume (microliter), etc.
 
 ## File Naming
-`gating.R` utilizes informed manual gating. Informed manual gating displays unstained gating parameters to better inform the gating of stained samples. It also works when re-analyzing a sample. It will display the previous gates to help guide new gating parameters. Informed manual gating relies on files having a consistent naming scheme which includes a unique naming prefix along with an identical numeric index indicating it is the same sample. 
+`gating.R` utilizes informed manual gating. Informed manual gating displays unstained gating parameters to better inform the gating of stained samples. It also works when re-analyzing a sample. It will display the previous gates to help guide new gating parameters. Informed manual gating relies on files having a consistent naming scheme which includes a unique naming prefix followed by an identical numeric index indicating it is the same sample. 
 
-Note that if you have a sample which is run unstained and stained, the unstained and stained files should each have a unique naming prefix along with an identical numeric index indicating it is the same sample. E.g. `sample_005.fcs` for unstained sample and `sybr_005.fcs` for the stained sample.  
+* If you have a sample which is run unstained and stained, the unstained and stained files should each have a unique naming prefix with an identical numeric index indicating it is the same sample. E.g. `sample_005.fcs` for unstained file and `sybr_005.fcs` for the stained file.  
 
 ## File Path Formatting
 Before starting analysis, ensure your data is saved in the following file path format to ensure compatibility with the `FCSplankton` analysis pipeline. 
