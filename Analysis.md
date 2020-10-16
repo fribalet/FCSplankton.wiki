@@ -102,7 +102,7 @@ dev.off()
 ```
 
 
-## Perform Aggregate statistics
+## Perform aggregate statistics
 1. Calculate the count and mean of normalized forward scatter and fluorescence values for one `fcs` file:
 
 ```
