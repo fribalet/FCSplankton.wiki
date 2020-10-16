@@ -9,10 +9,3 @@ FCSplankton requires R version 3.4.0 or newer.
 [1. Installation](https://github.com/fribalet/FCSplankton/wiki/Installation)
 
 [2. Analysis](https://github.com/fribalet/FCSplankton/wiki/Analysis)
-
-
-
-Authors: [François Ribalet](https://seaflow.netlify.app/authors/admin/), [Kelsy Cain](https://armbrustlab.ocean.washington.edu/people/cain/)
-
-Maintainer: Francois Ribalet <ribalet@uw.edu>
-
