@@ -22,11 +22,11 @@ if(unstained){folder <- "unstained"
 
 file_list <- list.files(paste0(folder,"/raw"), pattern = ".fcs$", full.names=T)
 ```
-Note that you can return the list of files within the current working folder by entering file_list into the R console.
+Note that you can return the list of files within the current working folder by entering `file_list` into the R console.
 
 ## Get consistent naming of PMT channels across FCS files
-The name of each PMT channels is user defined, so the first step is to make sure that the name of the PMT channels are consistent across samples. To do so, follow these steps:
-1. Read one file to create the dataframe with the raw data. If the raw data is log-amplified, make sure `transformation = TRUE`. If data is NOT log-amplified, then  `transformation = FALSE`.
+The name of each PMT channel is user-defined, so the first step is to make sure that the names of the PMT channels are consistent across samples. To do so, follow these steps:
+1. Read one file to create the data frame with the raw data. If the raw data is log-amplified, make sure `transformation = TRUE`. If data is NOT log-amplified, then  `transformation = FALSE`.
 
 ```
 this_file <- file_list[1]
@@ -60,7 +60,7 @@ To gate, simply click around the population of interest in the quartz window cre
 To close a gate, simultaneously press control/command and click.
 
 
-3. Classify bead particles from an FCS dataframe using the gating scheme provided by `gates.log`.
+3. Classify bead particles from an FCS data frame using the gating scheme provided by `gates.log`.
 ```
 fcs <- classify_fcs(fcs, gates.log[][1])
 ```
@@ -81,7 +81,7 @@ gates.log <- set_gating_params(fcs, "prochloro", "norm.scatter", "norm.red", gat
 gates.log <- set_gating_params(fcs, "picoeuk", "norm.scatter", "norm.red", gates.log)
 ```
 
-6. Apply gates and classify particles from the fcs dataframe using the gating schemes saved in gates.log. 
+6. Apply gates and classify particles from the fcs data frame using the gating schemes saved in gates.log. 
 ```
 fcs <- classify_fcs(fcs, gates.log)
 ```
