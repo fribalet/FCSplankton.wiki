@@ -130,7 +130,7 @@ for(population in unique(fcs$pop)){
 # Create an entry in a summary table to store the aggregate statistics data for this_file.
 table <- data.frame(cbind(stat_table, file=basename(this_file)))
 ```
-2. At the end of all files, you will get `summary_table` that lists the aggregate statistics for each file.
+2. At the end of all files, you will get `summary_table` that has the aggregate statistics for each file.
 ```
 summary_table <- rbind(summary_table, table)
 ```
