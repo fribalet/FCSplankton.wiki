@@ -9,3 +9,5 @@ FCSplankton requires R version 3.4.0 or newer.
 [1. Installation](https://github.com/fribalet/FCSplankton/wiki/Installation)
 
 [2. Analysis](https://github.com/fribalet/FCSplankton/wiki/Analysis)
+
+[3. Curation](https://github.com/fribalet/FCSplankton/wiki/Curation)
