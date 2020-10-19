@@ -28,7 +28,7 @@ if(unstained == FALSE){
 ``` 
 Above filters the stained `summary.csv` to only include “bacteria” population data. You can include all stained file populations you require by removing the filter and reading the stained `summary.csv` as `stained_summary`.
 
-4.	Read the first few lines of the metadata, `meta[1:3,]`, to know how to parse the metadata. Parse the metadata.txt columns and create a new metadata data frame. Add/remove columns as needed, just make sure all columns parsed are included in the metadata tibble. 
+4.	Read the first few lines of the metadata, `meta[1:3,]`, to know how to parse the metadata. Parse the `metadata.txt` columns and create a new metadata data frame. Add/remove columns as needed, just make sure all columns parsed are included in the metadata tibble. 
 ``` 
 # add required columns (filename, volume and comments) from metadata
 file <- paste0(meta$file,".fcs") # format  sample name to filename (.fcs)
@@ -46,7 +46,7 @@ comments <- meta$comments
 metadata <- tibble(file, time, lat, lon, depth, replicate, volume, stain, flag, comments)
 ``` 
 
-5.	Merge metadata and summary_table data. 
+5.	Merge `metadata` and `summary_table` data. 
 ``` 
 all <- merge(summary, metadata, by="file")
 all[1:3,]
