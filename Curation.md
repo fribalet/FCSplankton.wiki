@@ -26,7 +26,7 @@ if(unstained == FALSE){
   summary[1:3,]
 }
 ``` 
-Above filters the stained `summary.csv` to only include “bacteria” population data. You can include all stained file populations you require by removing the filter and reading the stained `summary.csv` as `stained_summary`:
+Above filters the stained `summary.csv` to only include “bacteria” population data. You can include all stained file populations you require by removing the filter and reading the stained `summary.csv` as `stained_summary`.
 
 4.	Read the first few lines of the metadata, `meta[1:3,]`, to know how to parse the metadata. Parse the metadata.txt columns and create a new metadata data frame. Add/remove columns as needed, just make sure all columns parsed are included in the metadata tibble. 
 ``` 
