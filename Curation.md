@@ -282,7 +282,7 @@ biomass.all %>%
 ```
 
 ## Save data
-1. Save the data as an excel spreadsheet that meets the standards for data submission into Simons Collaborative Marine Atlas Project (CMAP). This pivots the `new.all` from a long format to the wide format, selects a single index of refraction for each population to get one cell diameter and carbon content estimate for each file, and calculates biomass values. 
+1. Save the data as an excel spreadsheet that meets the standards for data submission into [Simons Collaborative Marine Atlas Project (CMAP)](https://simonscmap.com/datasubmission/guide). This pivots the `new.all` from a long format to the wide format, selects a single index of refraction for each population to get one cell diameter and carbon content estimate for each file, and calculates biomass values. 
 ```
 project <- basename(getwd())
 cruise <- "" # Cruise ID (ex. KM1906); leave blank if samples were not collected during a cruise
