@@ -142,7 +142,7 @@ mie <- read.csv(system.file("scatter", paste0("calibrated-mieINFLUX.csv"),packag
 
 mie[1:3,] 
 ```
-2. Convert the scatter values to cell diameter and carbon content values by finding the closest scatter value match. Select the correct instrument the samples were analyzed on. 
+2. Convert the scatter values to cell diameter and carbon content values by finding the closest scatter value match. Save the cell diameter and carbon content values to `new.all`. NOTE: Be sure to select the correct instrument the samples were analyzed on. 
 ```
 # find closest matches in Mie lookup table
 id <- findInterval(new.all$scatter, mie$scatter)
