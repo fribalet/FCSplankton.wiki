@@ -133,9 +133,10 @@ new.all %>%
 ```
 
 ## Size and carbon content conversion
-Cell size and carbon content conversions are done using light scatter values and the Mie Theory. The result gives lower, middle, and upper estimates of cell diameter and carbon content values based on high, middle, and low indexes of refraction, respectively. See [fsc-size-calibration](https://github.com/seaflow-uw/fsc-size-calibration) and [fsc-poc-calibration](https://github.com/seaflow-uw/fsc-poc-calibration) for more information about the conversion from light scattering measured by an Influx flow cytometer to cell diameter and carbon content. `mieINFLUX.csv` is the Mie theory lookup table with scatter values for cell diameter, and carbon content conversions calibrated for the Armbrust Lab’s Influx flow cytometers. 
+Cell size and carbon content conversions are done using light scatter values and the Mie Theory. The result gives lower, middle, and upper estimates of cell diameter and carbon content values based on high, middle, and low indexes of refraction, respectively. See [fsc-size-calibration](https://github.com/seaflow-uw/fsc-size-calibration) and [fsc-poc-calibration](https://github.com/seaflow-uw/fsc-poc-calibration) for more information about the conversion from light scattering measured by an Influx flow cytometer to cell diameter and carbon content. 
+`mieINFLUX.csv` is the Mie theory lookup table with scatter values for cell diameter, and carbon content conversions calibrated for the Armbrust Lab’s Influx flow cytometers. 
 
-1. the `mieINFLUX.csv`. NOTE: Two different Influx flow cytometers, Leo and Penny, are included in the same Mie lookup table. Choose the column index for the correct instrument that samples were run on.
+1. Read Mie theory lookup table `mieINFLUX.csv`. NOTE: Two different Influx flow cytometers, Leo and Penny, are included in the same Mie lookup table. Choose the column index for the correct instrument that samples were run on.
 ```
 mie <- read.csv(system.file("scatter", paste0("calibrated-mieINFLUX.csv"),package="FCSplankton"))
 
