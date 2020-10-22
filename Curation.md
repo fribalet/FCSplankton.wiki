@@ -165,7 +165,7 @@ Create a `/plots` folder within the `/Project_Folder` to save plots to.
 1. Being plotting `abundance`, `scatter`, `red` fluorescence, and `orange` fluorescence values. Filter data and customize plots according to sample metadata and any experimental information. Below is an example of a surface abundance plot and an abundance depth profile. Change the value within `dplyr::summarize()`, y-axis label, and image file name to plot and save `scatter`, `red`, or `orange` profiles. 
 ```
 new.all %>%
-    dplyr::filter(population != "beads" & population != "unknown" & depth < 20) %>%
+    dplyr::filter(population != "beads" & population != "unknown" & depth < 20 & flag == 0) %>%
     dplyr::group_by(lat, population) %>%
     dplyr::summarize(sd = sd(abundance),
               avg=mean(abundance)) %>%
@@ -178,7 +178,7 @@ new.all %>%
  ggsave("surface_abundance.png", path = "./plots")
 
 new.all %>%
-    dplyr::filter(population != "beads" & population != "unknown") %>%
+    dplyr::filter(population != "beads" & population != "unknown" & flag == 0) %>%
     dplyr::group_by(lat, depth, population) %>%
     dplyr::summarize(avg=mean(abundance)) %>%
     ggplot(aes(lat, -depth)) + 
@@ -191,7 +191,7 @@ new.all %>%
  ggsave("abundance_depth_profile.png", path = "./plots")
 ```
 
-2. Mie theory conversion uses a range of indexes of refraction to estimate the cell diameter and carbon content. Plot the range of value estimates for cell diameter and carbon content. 
+2. Mie theory conversion uses a range of indexes of refraction to get a lower, middle, and upper estimate of the cell diameter and carbon content. Plot the range of estimates for cell diameter and carbon content. 
 ```
 new.all %>%
     dplyr::filter(population != "beads" & population != "unknown" & depth < 20 & flag == 0) %>%
@@ -222,7 +222,7 @@ new.all %>%
  ggsave("surface_carbon_content_RI_range.png", path = "./plots")
 ```
 
-3. Select the appropriate index of refraction value that best estimates each populations' cell diameter and carbon content. 
+3. Select the appropriate index of refraction value that best estimates each population's cell diameter and carbon content. 
 ```
 # select specific refractive indexes for each populations
 lwr <- new.all %>%
@@ -238,7 +238,7 @@ mid <- new.all %>%
 RI.all <- merge(lwr, mid, all = TRUE)
 ```
 
-4. Plot the cell diameter and carbon content estimates.  
+4. Plot the cell diameter and carbon content estimates based on a single index of refraction.  
 ```
 RI.all %>%
     dplyr::filter(population != "beads" & population != "unknown" & depth < 20 & flag == 0) %>%
@@ -282,7 +282,7 @@ biomass.all %>%
 ```
 
 ## Save data
-1. Save the data as an excel spreadsheet that meets the standards for data submission into Simons Collaborative Marine Atlas Project (CMAP). 
+1. Save the data as an excel spreadsheet that meets the standards for data submission into Simons Collaborative Marine Atlas Project (CMAP). This pivots the `new.all` from a long format to the wide format, selects a single index of refraction for each population to get one cell diameter and carbon content estimate for each file, and calculates biomass values. 
 ```
 project <- basename(getwd())
 cruise <- "" # Cruise ID (ex. KM1906); leave blank if samples were not collected during a cruise
