@@ -55,7 +55,7 @@ all[1:3,]
 ## Data Correction
 Stained samples bacteria and Prochlorococcus populations sometimes need to be gated together as a single population when the populations can be difficult to deconvolve, even with the informed manual gating. If this is the case, make sure to gate all stained samples the same way. FCSplankton can correct the bacteria population data by removing the Prochlorococcus unstained count and scatter values from the stained bacteria/Prochlorococcus sample values. This data correction is made under the assumption that staining these populations doesn’t significantly change the count or scatter values. 
 
-If you gate bacteria and Prochlorococcus populations separately, skip the bacteria count correction and run `new.all <- all`.
+If you gate bacteria and Prochlorococcus populations separately, calculate abundance values `all$abundance <- all$count / all$volume`, skip the bacteria count correction, and run `new.all <- all`.
 
 1. Calculate abundance values `all$abundance <- all$count / all$volume`.
 
