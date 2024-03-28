@@ -146,7 +146,7 @@ When SYBR staining samples, heterotrophic bacteria and Prochlorococcus populatio
 
 1. Get PSD bin column names `clmn <- grep("^\\[.*?)$", names(DIST))`. 
 
-2. Remove prochlorococcus population from bacteria + prochlorococcus PSD.
+2. Remove unstained prochlorococcus PSD from the bacteria + prochlorococcus PSD.
 ```
 PSD_all <- cyano_psd <- DIST %>%
   dplyr::filter(stain!=1) # Only include unstained populations. Bacteria samples will be added back during the correction step.
