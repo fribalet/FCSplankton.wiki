@@ -1,5 +1,4 @@
-Now that the gating parameters are set and all the samples have been analyzed using gating.R, you can now begin curating the cytometry data by generating the particle size distribution (PSD). To do this open the code [PSD.R] (https://github.com/fribalet/FCSplankton/blob/master/PSD.R). 
-
+Now that the gating parameters are set and all the samples have been analyzed using gating.R, you can now begin curating the cytometry data by generating the particle size distribution (PSD). To do this open the [PSD.R code](https://github.com/fribalet/FCSplankton/blob/master/PSD_to_CMAP.R). 
 ## Load Data
 1. Load the required packages.
 ```
