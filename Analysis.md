@@ -140,5 +140,6 @@ summary_table <- rbind(summary_table, table)
 write_csv(summary_table,path=paste0(folder, "/summary.csv"))
 ```
 
-This `.csv` file will later be merged with sample metadata to curate all the data into a single excel spreadsheet formatted specifically for Simons CMAP ingestion. 
-The curation is done in a Jupyter notebook available [here](https://github.com/fribalet/FCSplankton/blob/master/notebooks/curation.ipynb). 
+The saved gating parameters will later be used to generate particle size distribution (PSD) data and then curated into a single excel spreadsheet formatted specifically for Simons CMAP ingestion. 
+
+Next step is generating the PSD. Code available [here](https://github.com/fribalet/FCSplankton/blob/master/PSD.R). 
