@@ -45,7 +45,7 @@ metadata[1:3,]
 ``` 
 
 ## Create and bin particle size distribution (PSD) data
-1. Set the PSD bin widths
+1. Set the PSD bins and bin widths.
 ``` 
 m <- 137
 v_min <- 0.002
