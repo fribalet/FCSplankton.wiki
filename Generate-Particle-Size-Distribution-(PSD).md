@@ -60,7 +60,7 @@ Cell size and carbon quota conversions are done using forward light scatter valu
 
 `mieINFLUX.csv` is the Mie theory lookup table with scatter values for cell diameter, and carbon content conversions calibrated for the Armbrust Lab’s Influx flow cytometers. 
 
-Note: Make sure you are using the correct instrument for proper Mie-theory conversion (`Qc_Penny_lwr` or `Qc_Leo_lwr`).
+Note: Make sure you are using the correct instrument for proper Mie-theory conversion (`"Qc_Penny_lwr"` or `"Qc_Leo_lwr"`).
 
 ```
 if(unstained){folder <- "unstained"
