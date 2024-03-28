@@ -55,7 +55,7 @@ print(breaks)
 ``` 
 
 2. Load saved gating parameters and generate PSD binned by light scatter based cellular carbon quota values. 
-### Note on Cell Size and Carbon Quota Conversions
+### Note on Cell Size and Carbon Quota Conversions:
 Cell size and carbon quota conversions are done using forward light scatter values and the Mie Theory. The result gives lower, middle, and upper estimates of cell diameter and carbon content (Qc) values based on high, middle, and low indexes of refraction, respectively. See [fsc-size-calibration](https://github.com/seaflow-uw/fsc-size-calibration) and [fsc-poc-calibration](https://github.com/seaflow-uw/fsc-poc-calibration) for more information about the conversion from light scattering measured by an Influx flow cytometer to cell diameter and carbon content. 
 
 `mieINFLUX.csv` is the Mie theory lookup table with scatter values for cell diameter, and carbon content conversions calibrated for the Armbrust Lab’s Influx flow cytometers. 
