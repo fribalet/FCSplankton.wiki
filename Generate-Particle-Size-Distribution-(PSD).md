@@ -142,7 +142,7 @@ for(folder_name in folder){
 ```
 
 ## Data correction 
-When SYBR staining samples, heterotrophic bacteria and Prochlorococcus populations can be difficult to deconvolve, even with the informed manual gating, so they are often gated together. If this is the case, make sure to gate all stained samples the same way. FCSplankton can correct the bacteria population data by leveraging the PSD. Specifically, each gated populations' PSD was binned by forward scatter values, then the unstained Prochlorococcus PSD is removed from the stained bacteria + Prochlorococcus PSD to remove the unstained Prochlorococcus from the stained bacteria + Prochlorococcus population. This data correction is made under the assumption that staining these populations doesn’t significantly change the count or scatter values. 
+When SYBR staining samples, heterotrophic bacteria and Prochlorococcus populations can be difficult to deconvolve, even with the informed manual gating, so they are often gated together. If this is the case, make sure to gate all stained samples the same way. FCSplankton can correct the bacteria population data by leveraging the PSD. Specifically, each gated populations PSD is binned by forward scatter values, then the unstained Prochlorococcus PSD is removed from the stained bacteria + Prochlorococcus PSD, and gives corrected bacteria abundance and light scatter based measurements. This data correction is made under the assumption that staining these populations doesn’t significantly change the particle counts or scatter values. 
 
 1. Get PSD bin column names `clmn <- grep("^\\[.*?)$", names(DIST))`. 
 
