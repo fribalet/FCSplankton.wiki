@@ -6,10 +6,10 @@ FCSplankton requires R version 3.4.0 or newer.
 
 ### Tutorials:
 
-[1. Installation](https://github.com/fribalet/FCSplankton/wiki/Installation)
+[1. Installation](https://github.com/fribalet/FCSplankton/wiki/1.-Installation)
 
-[2. Analysis](https://github.com/fribalet/FCSplankton/wiki/Analysis)
+[2. Analysis](https://github.com/fribalet/FCSplankton/wiki/2.-Analysis)
 
-[3. Generate Particle Size Distribution](https://github.com/fribalet/FCSplankton/wiki/Generate-Particle-Size-Distribution-(PSD))
+[3. Generate Particle Size Distribution](https://github.com/fribalet/FCSplankton/wiki/3.-Generate-Particle-Size-Distribution-(PSD))
 
-[4. Curation](https://github.com/fribalet/FCSplankton/wiki/Curation)
+[4. Curation](https://github.com/fribalet/FCSplankton/wiki/4.-Curation)
