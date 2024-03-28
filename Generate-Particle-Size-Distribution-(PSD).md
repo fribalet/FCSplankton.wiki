@@ -206,9 +206,9 @@ PSD_long$Qc[sapply(PSD_long$Qc, is.infinite)] <- NA
 PSD <- dplyr::filter(PSD_long,abundance_per_bin != 0)
 ```
 
-4. Calculate biomass (µC per µl) per bin.
+4. Calculate biomass (µgC/L) per bin.
 ```
-PSD$biomass_per_bin <- PSD$Qc * PSD$abundance_per_bin
+PSD$biomass_per_bin <- PSD$Qc * PSD$abundance_per_bin # (pgC/cell * cell/µL)
 ```
 
 5. Find closest equivilent spherical diameter matches to the carbon quota from the Mie lookup table for each particle.
