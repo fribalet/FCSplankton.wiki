@@ -12,6 +12,6 @@ FCSplankton requires R version 3.4.0 or newer.
 
 [3. Generate Particle Size Distribution](https://github.com/fribalet/FCSplankton/wiki/3.-Generate-Particle-Size-Distribution-(PSD))
 
-[4. Plot Particle Size Distribution](https://github.com/fribalet/FCSplankton/wiki/4.-Plot-PSD)
+[4. Plot Particle Size Distribution](https://github.com/fribalet/FCSplankton/wiki/4.-Plot-Particle-Size-Distribution-(PSD))
 
 [5. Curation](https://github.com/fribalet/FCSplankton/wiki/5.-Curation)
